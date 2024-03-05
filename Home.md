@@ -73,6 +73,18 @@ This Project is open to the public and we welcome all those who would like to be
 
 ## Recordings from Past Calls
 
+* [Feb 20, 2024](https://www.youtube.com/watch?v=OsdB7twQlBI)
+* [Feb 07, 2024](https://www.youtube.com/watch?v=SUd8Csl5JHo)
+* [Jan 16, 2024](https://www.youtube.com/watch?v=AtDoWY2Ulcw)
+* [Jan 03, 2024](https://www.youtube.com/watch?v=lW128Nox_fY)
+* [Dec 06, 2023](https://www.youtube.com/watch?v=y23U_hnsQmI)
+* [Nov 21, 2023](https://www.youtube.com/watch?v=Z0K-f8UN7kE)
+* [Nov 01, 2023](https://www.youtube.com/watch?v=I6_BgNgTLhE)
+* [Nov 01, 2023](https://www.youtube.com/watch?v=VdkSMLj8IIY)
+* [Oct 04, 2023](https://www.youtube.com/watch?v=Najp09vYJHs)
+* [Sep 19, 2023](https://www.youtube.com/watch?v=imNhC-NFgak)
+* [Sep 06, 2023](https://www.youtube.com/watch?v=QygslZiJE3M)
+* [Aug 02, 2023](https://www.youtube.com/watch?v=WbNH8xMUXhs)
 * [Jul 5, 2023](https://www.youtube.com/watch?v=KeVJqbuSv_U)
 * [Jun 20, 2023](https://www.youtube.com/watch?v=6dlQRmMpJ0w)
 * [Jun 7, 2023](https://www.youtube.com/watch?v=fSsYGi7Sp6I)
