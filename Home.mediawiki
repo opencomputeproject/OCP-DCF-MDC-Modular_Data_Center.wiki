@@ -1,6 +1,5 @@
 <img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/c7165a61f6c84761f4e3caf2eb9ba98f773516b2.png" width="125" alt="Modular Data Center logo" />
 
-[[File:OCP-Open-compute-modular-data-3x-v1-38.png|right]]
 ==Welcome==
 
 :Welcome to the OCP '''MDC (Modular Data Center)''' Subproject.
@@ -87,7 +86,7 @@
 |-
 !2024!!2023!!2022!!2021!!2020!!2019!!2018!!
 |-
-| style="width:14%; vertical-align:top; style="text-align:left;" |
+| style="width:14%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=ap8if_77_MY Jul 16, 2024]
 * [https://www.youtube.com/watch?v=xeGQmm5AgBA Jul 03, 2024]
 * [https://www.youtube.com/watch?v=H0mNuyL00uc Jun 18, 2024]
@@ -101,7 +100,7 @@
 * [https://www.youtube.com/watch?v=SUd8Csl5JHo Feb 07, 2024]
 * [https://www.youtube.com/watch?v=AtDoWY2Ulcw Jan 16, 2024]
 * [https://www.youtube.com/watch?v=lW128Nox_fY Jan 03, 2024]
-| style="width:14%; vertical-align:top; style="text-align:left;" |
+| style="width:14%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=y23U_hnsQmI Dec 06, 2023]
 * [https://www.youtube.com/watch?v=Z0K-f8UN7kE Nov 21, 2023]
 * [https://www.youtube.com/watch?v=I6_BgNgTLhE Nov 01, 2023]
@@ -119,7 +118,7 @@
 * [https://www.youtube.com/watch?v=iiJjy3fpSaA Feb 21, 2023]
 * [https://www.youtube.com/watch?v=S-PxiGH5KBo Feb 01, 2023]
 * [https://www.youtube.com/watch?v=5Q4E4AIvRaI Jan 04, 2023]
-| style="width:14%; vertical-align:top; style="text-align:left;" |
+| style="width:14%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=ow6tYVOgp4Y Dec 20, 2022]
 * [https://www.youtube.com/watch?v=CdMEqG5iVCQ Dec 07, 2022]
 * [https://docs.google.com/document/d/1eCyPfBaqc4HJUHu9HFJAtP6orjGJw1882EGNdc_zLXM/edit 2022 Meeting Minutes]
@@ -129,7 +128,7 @@
 * [https://www.youtube.com/watch?v=AgPi83BvU1M Jul 06, 2022]
 * [https://www.youtube.com/watch?v=0h0zw_RTL-k Jun 01, 2022]
 * [https://www.youtube.com/watch?v=1H2B3ownw58 May 04, 2022]
-| style="width:14%; vertical-align:top; style="text-align:left;" |
+| style="width:14%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=AEXsLsjIrwk Sep 21, 2021]
 * [https://www.youtube.com/watch?v=a_kSow_8zoE Sep 01, 2021]
 * [https://www.youtube.com/watch?v=lu1XruFnkeg Aug 17, 2021]
@@ -142,7 +141,7 @@
 * [https://www.youtube.com/watch?v=AvWudfXyJBc Mar 16, 2021]
 * [https://www.youtube.com/watch?v=v8OCYPIujsU Feb 16, 2021]
 * [https://www.youtube.com/watch?v=U4c_QrU2CQQ Feb 03, 2021]
-| style="width:14%; vertical-align:top; style="text-align:left;" |
+| style="width:14%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=H-E13KKUjJU Jan 06, 2020]
 * [https://www.youtube.com/watch?v=hTL_dvm71_0 Dec 02, 2020]
 * [https://www.youtube.com/watch?v=ZD8AlGiIllA Nov 04, 2020]
@@ -151,7 +150,7 @@
 * [https://www.youtube.com/watch?v=sPDD1i-Ng_k Aug 05, 2020]
 * [https://www.youtube.com/watch?v=N6SsY8FLRKE Jul 01, 2020]
 * [https://www.youtube.com/watch?v=e4O2Y3szz6o Jun 03, 2020]
-| style="width:14%; vertical-align:top; style="text-align:left;" |
+| style="width:14%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=sJrsFxkIn4s Nov 06, 2019]
 * [https://www.youtube.com/watch?v=QzKwqY070i0 Sep 04, 2019]
 * [https://www.youtube.com/watch?v=w_Jgn4RwCV0 Jun 05, 2019]
@@ -163,7 +162,7 @@
 * [https://www.youtube.com/watch?v=dGAV0K-9pkc MDC Working Session: Jan 29, 2019]
 * [https://www.youtube.com/watch?v=BokDM0duMc0 Jan 09, 2019]
 * [https://www.youtube.com/watch?v=7ucOwgSevqo Jan 02, 2019]
-| style="width:14%; vertical-align:top; style="text-align:left;" |
+| style="width:14%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=1eRbRNlS-bc Dec 12, 2018]
 * [https://www.youtube.com/watch?v=xDGJtEZxzl4 Dec 05, 2018]
 * [https://www.youtube.com/watch?v=uMv2rJYa1R0 MDC Working Session: Dec 4, 2018]
