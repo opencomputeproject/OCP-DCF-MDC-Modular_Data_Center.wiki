@@ -84,9 +84,9 @@
 
 {| class="wikitable" style="width:100%;"
 |-
-!2024!!2023!!2022!!2021!!2020!!2019!!2018!!
+!2024!!2023!!2022!!2021!!2020!!2019!!2018!
 |-
-| style="width:14%; vertical-align:top; text-align:left;" |
+| style="width:15%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=ap8if_77_MY Jul 16, 2024]
 * [https://www.youtube.com/watch?v=xeGQmm5AgBA Jul 03, 2024]
 * [https://www.youtube.com/watch?v=H0mNuyL00uc Jun 18, 2024]
@@ -100,7 +100,7 @@
 * [https://www.youtube.com/watch?v=SUd8Csl5JHo Feb 07, 2024]
 * [https://www.youtube.com/watch?v=AtDoWY2Ulcw Jan 16, 2024]
 * [https://www.youtube.com/watch?v=lW128Nox_fY Jan 03, 2024]
-| style="width:14%; vertical-align:top; text-align:left;" |
+| style="width:15%; vertical-align:top; text-align:left;" |
 * [https://www.youtube.com/watch?v=y23U_hnsQmI Dec 06, 2023]
 * [https://www.youtube.com/watch?v=Z0K-f8UN7kE Nov 21, 2023]
 * [https://www.youtube.com/watch?v=I6_BgNgTLhE Nov 01, 2023]
